@@ -4,9 +4,9 @@
 **爱拍av最新网址：**
 ***
 
-aipaiav.cc
+<a href="http://www.aipaiav.cc">aipaiav.cc</a>
 
-aipaiav.com
+<a href="http://www.aipaiav.cc">aipaiav.cc</a>
 ***
 爱拍AV永久国际域名（需VPN访问）------aipaiav.cc
 ***
